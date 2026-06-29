@@ -1,0 +1,407 @@
+/*=========================================
+        GLOBAL ANIMATIONS
+=========================================*/
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*=========================================
+        FADE ANIMATIONS
+=========================================*/
+
+.fade-left{
+
+    animation:fadeLeft 1s ease forwards;
+
+}
+
+.fade-right{
+
+    animation:fadeRight 1s ease forwards;
+
+}
+
+.fade-up{
+
+    animation:fadeUp 1s ease forwards;
+
+}
+
+.fade-down{
+
+    animation:fadeDown 1s ease forwards;
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+            FLOATING
+=========================================*/
+
+.float{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+        ROTATING RING
+=========================================*/
+
+.rotate-ring{
+
+    animation:rotateRing 18s linear infinite;
+
+}
+
+@keyframes rotateRing{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*=========================================
+        PROGRESS BAR
+=========================================*/
+
+@keyframes fillBar{
+
+    from{
+
+        width:0;
+
+    }
+
+}
+
+/*=========================================
+        SHIMMER EFFECT
+=========================================*/
+
+@keyframes shimmer{
+
+    0%{
+
+        left:-120%;
+
+    }
+
+    100%{
+
+        left:150%;
+
+    }
+
+}
+
+/*=========================================
+        PULSE GLOW
+=========================================*/
+
+.pulse{
+
+    animation:pulseGlow 2.5s infinite;
+
+}
+
+@keyframes pulseGlow{
+
+    0%{
+
+        box-shadow:0 0 0 rgba(37,99,235,.15);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 30px rgba(37,99,235,.35);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(37,99,235,.15);
+
+    }
+
+}
+
+/*=========================================
+        BUTTON HOVER
+=========================================*/
+
+.primary-btn,
+.secondary-btn,
+.project-btn{
+
+    transition:
+
+        transform .3s ease,
+
+        box-shadow .3s ease,
+
+        background .3s ease;
+
+}
+
+.primary-btn:hover,
+.secondary-btn:hover,
+.project-btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/*=========================================
+        CARD HOVER
+=========================================*/
+
+.about-card,
+.skill-card,
+.service-card,
+.project-card,
+.resume-card,
+.certificate-card,
+.contact-card{
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease;
+
+}
+
+/*=========================================
+        IMAGE ZOOM
+=========================================*/
+
+.project-image{
+
+    overflow:hidden;
+
+}
+
+.project-image img{
+
+    transition:transform .5s ease;
+
+}
+
+.project-card:hover .project-image img{
+
+    transform:scale(1.08);
+
+}
+
+/*=========================================
+        NAV UNDERLINE
+=========================================*/
+
+.nav-links a::after{
+
+    transition:width .3s ease;
+
+}
+
+/*=========================================
+        BACK TO TOP
+=========================================*/
+
+#backToTop{
+
+    transition:
+
+        transform .3s ease,
+
+        opacity .3s ease;
+
+}
+
+#backToTop:hover{
+
+    transform:translateY(-8px) scale(1.05);
+
+}
+
+/*=========================================
+        LOADER
+=========================================*/
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.loader-circle{
+
+    width:70px;
+
+    height:70px;
+
+    border:6px solid #dbeafe;
+
+    border-top:6px solid #2563eb;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}

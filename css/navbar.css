@@ -1,0 +1,266 @@
+/* ===================================
+            NAVBAR
+=================================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+}
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:var(--navbar-bg);
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-bottom:1px solid var(--navbar-border);
+
+    transition:var(--transition);
+
+}
+
+/* ===========================
+            LOGO
+=========================== */
+
+.logo{
+
+    font-family:'Space Grotesk',sans-serif;
+
+    font-size:1.8rem;
+
+    font-weight:700;
+
+    color:var(--heading);
+
+    cursor:pointer;
+
+}
+
+.logo span{
+
+    color:var(--primary);
+
+}
+
+/* ===========================
+         NAV LINKS
+=========================== */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:2rem;
+
+}
+
+.nav-links li{
+
+    position:relative;
+
+}
+
+.nav-links a{
+
+    color:var(--text);
+
+    font-family:'JetBrains Mono',monospace;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    transition:var(--transition);
+
+    padding:5px 0;
+
+}
+
+/* Underline Animation */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--primary);
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+/* ===========================
+        RIGHT ACTIONS
+=========================== */
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* ===========================
+        DARK MODE BUTTON
+=========================== */
+
+#theme-toggle{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--theme-toggle-bg);
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    transition:var(--transition);
+
+}
+
+#theme-toggle:hover{
+
+    background:var(--primary);
+
+    color:var(--on-primary);
+
+    transform:rotate(15deg);
+
+}
+
+/* ===========================
+        HAMBURGER
+=========================== */
+
+.hamburger{
+
+    display:none;
+
+    border:none;
+
+    background:var(--transparent);
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+    color:var(--primary);
+
+}
+
+/* ===========================
+        NAV SHADOW
+=========================== */
+
+header.scrolled .navbar{
+
+    box-shadow:var(--shadow-nav);
+
+}
+
+/* ===========================
+      SMALL LAPTOP
+=========================== */
+
+@media(max-width:992px){
+
+    .nav-links{
+
+        gap:1.2rem;
+
+    }
+
+}
+
+/* ===========================
+      MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .hamburger{
+
+        display:block;
+
+    }
+
+    .nav-links{
+
+        position:absolute;
+
+        top:100%;
+
+        left:0;
+
+        width:100%;
+
+        background:var(--surface);
+
+        flex-direction:column;
+
+        gap:1.5rem;
+
+        padding:30px;
+
+        box-shadow:var(--shadow);
+
+        display:none;
+
+    }
+
+    .nav-links.active{
+
+        display:flex;
+
+    }
+
+}
